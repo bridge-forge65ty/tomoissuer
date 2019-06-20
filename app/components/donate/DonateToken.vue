@@ -1,8 +1,8 @@
 <template>
-    <div class="container container-min">
+    <div class="container container-small">
         <div class="tomo-donate">
             <h2 class="tmp-title-large">Donate TRC-21 transaction fee</h2>
-            <div class="txt-info">
+            <div class="box-desc">
                 <h6 class="tmp-title-normal weightbold">What is donation fee</h6>
                 <p>
                     TomoChain is an innovative solution to scalability problem with the
@@ -13,7 +13,7 @@
                 </p>
             </div>
             <b-form
-                class="form-form-donate"
+                class="tmp-form-one"
                 novalidate
                 @submit.prevent="validate()">
                 <b-form-group
@@ -39,8 +39,7 @@
                 <div class="btn-box">
                     <b-button
                         class="tmp-btn-blue"
-                        type="submit"
-                        variant="primary">Save & Review</b-button>
+                        type="submit">Save & Review</b-button>
                 </div>
             </b-form>
         </div>
