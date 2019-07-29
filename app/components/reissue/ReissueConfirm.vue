@@ -38,13 +38,13 @@
             </div>
             <div class="btn-box">
                 <b-button
-                    :to="'/reissue/' + address"
-                    class="tmp-btn-boder-violet btn-min">
+                    :to="'/reissueToken/' + address"
+                    class="tmp-btn-boder-blue btn-min">
                     Back
                 </b-button>
                 <b-button
                     v-b-modal.modal-deposit
-                    class="tmp-btn-violet">
+                    class="tmp-btn-blue">
                     Reissue
                 </b-button>
             </div>

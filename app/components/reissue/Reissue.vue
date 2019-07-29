@@ -46,7 +46,7 @@
                 <div class="btn-box">
                     <b-button
                         class="tmp-btn-blue"
-                        type="submit">Save & Review</b-button>
+                        type="submit">Next</b-button>
                 </div>
             </b-form>
         </div>
